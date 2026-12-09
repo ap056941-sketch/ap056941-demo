@@ -1,5 +1,6 @@
-# ap056941-demo
+ap056941-demo
 
-This is my first Git Repository
+# This is my first Git Repository
 <br>
-Author - Amit Pradhan(ITER BBSR)
+
+# Author - Amit Pradhan(ITER BBSR)
